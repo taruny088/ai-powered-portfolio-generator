@@ -1,0 +1,9 @@
+.env
+env/
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+index.html
+style.css
+script.js
